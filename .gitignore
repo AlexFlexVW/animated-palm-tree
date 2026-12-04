@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- C ---
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+*.d
+*.slo
+*.lo
+*.la
+*.gch
+*.pch
+*.ilk
+*.exp
+*.lib
+*.pdb
+build/
